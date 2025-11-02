@@ -1,42 +1,36 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Api\\PlataformaEducativa.Api.csproj": {}
+    "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Api/PlataformaEducativa.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Api\\PlataformaEducativa.Api.csproj": {
+    "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Api/PlataformaEducativa.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Api\\PlataformaEducativa.Api.csproj",
+        "projectUniqueName": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Api/PlataformaEducativa.Api.csproj",
         "projectName": "PlataformaEducativa.Api",
-        "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Api\\PlataformaEducativa.Api.csproj",
-        "packagesPath": "C:\\Users\\kabe_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Api\\obj\\",
+        "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Api/PlataformaEducativa.Api.csproj",
+        "packagesPath": "/home/zapgut/.nuget/packages/",
+        "outputPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Api/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\kabe_\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/zapgut/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\PlataformaEducativa.Application.csproj": {
-                "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\PlataformaEducativa.Application.csproj"
+              "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/PlataformaEducativa.Application.csproj": {
+                "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/PlataformaEducativa.Application.csproj"
               },
-              "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\PlataformaEducativa.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\PlataformaEducativa.Infrastructure.csproj"
+              "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/PlataformaEducativa.Infrastructure.csproj": {
+                "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/PlataformaEducativa.Infrastructure.csproj"
               }
             }
           }
@@ -45,21 +39,29 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[9.0.7, )"
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [
@@ -81,40 +83,34 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\PlataformaEducativa.Application.csproj": {
+    "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/PlataformaEducativa.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\PlataformaEducativa.Application.csproj",
+        "projectUniqueName": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/PlataformaEducativa.Application.csproj",
         "projectName": "PlataformaEducativa.Application",
-        "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\PlataformaEducativa.Application.csproj",
-        "packagesPath": "C:\\Users\\kabe_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Application\\obj\\",
+        "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/PlataformaEducativa.Application.csproj",
+        "packagesPath": "/home/zapgut/.nuget/packages/",
+        "outputPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Application/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\kabe_\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/zapgut/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj": {
-                "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj"
+              "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj": {
+                "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj"
               }
             }
           }
@@ -123,17 +119,11 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "imports": [
             "net461",
             "net462",
@@ -150,37 +140,31 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj": {
+    "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj",
+        "projectUniqueName": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj",
         "projectName": "PlataformaEducativa.Domain",
-        "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj",
-        "packagesPath": "C:\\Users\\kabe_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\obj\\",
+        "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj",
+        "packagesPath": "/home/zapgut/.nuget/packages/",
+        "outputPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\kabe_\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/zapgut/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {}
           }
         },
@@ -188,17 +172,11 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "imports": [
             "net461",
             "net462",
@@ -215,40 +193,34 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\PlataformaEducativa.Infrastructure.csproj": {
+    "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/PlataformaEducativa.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\PlataformaEducativa.Infrastructure.csproj",
+        "projectUniqueName": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/PlataformaEducativa.Infrastructure.csproj",
         "projectName": "PlataformaEducativa.Infrastructure",
-        "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\PlataformaEducativa.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\kabe_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Infrastructure\\obj\\",
+        "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/PlataformaEducativa.Infrastructure.csproj",
+        "packagesPath": "/home/zapgut/.nuget/packages/",
+        "outputPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Infrastructure/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\kabe_\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/home/zapgut/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net9.0"
+          "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net9.0": {
-            "targetAlias": "net9.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj": {
-                "projectPath": "C:\\Users\\kabe_\\Documents\\C#\\PlataformaEducativa\\PlataformaEducativa.Domain\\PlataformaEducativa.Domain.csproj"
+              "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj": {
+                "projectPath": "/home/zapgut/Plataforma-Educativa/PlataformaEducativa.Domain/PlataformaEducativa.Domain.csproj"
               }
             }
           }
@@ -257,17 +229,27 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
-        "net9.0": {
-          "targetAlias": "net9.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -284,7 +266,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
